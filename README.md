@@ -1,8 +1,8 @@
 # World News in One Image — Thursday 26 November 2026
 
-[![make.fun badge](https://make.fun/badge/news-image-20261126.svg?repo=akbare12/news-26-b104-numbers)](https://make.fun/bounty/news-image-20261126)
-[![make.fun rank](https://make.fun/badge/news-image-20261126/rank.svg?repo=akbare12/news-26-b104-numbers)](https://make.fun/bounty/news-image-20261126)
-[![make.fun reward](https://make.fun/badge/news-image-20261126/reward.svg?repo=akbare12/news-26-b104-numbers)](https://make.fun/bounty/news-image-20261126)
+[![make.fun badge](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126)
+[![rank](https://make.fun/badge/news-image-20261126/akbare12/news-26-b104-numbers/rank.svg)](https://make.fun/bounty/news-image-20261126)
+[![reward](https://make.fun/badge/news-image-20261126/akbare12/news-26-b104-numbers/reward.svg)](https://make.fun/bounty/news-image-20261126)
 
 One image summing up the world's news of **Thursday 26 November 2026** —
 50 stories across 10+ regions, drawn as a newspaper front page
